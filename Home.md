@@ -13,11 +13,5 @@ Olá! Vamos colocar aqui um passo a passo básico, em caso de dúvidas abra uma 
 
 ### Quer editar o código?
 
-Você pode fazer um Fork do projeto para você, ou, se sua intenção for de incrementar ou melhorar o código existente em algum ponto você também pode seguir os passos abaixo
-
-- Crie uma branch a partir de master usando o comando `git checkout -b nomeDaSuaBranch`
-- Depois de fazer as alterações faça commit usando `git commit -am "detalhes sobre suas alterações"`
-- E então `git push origin nomeDaSuaBranch`
-
-> Com isso, você terá uma branch criada e suas alterações serão enviadas para o Github.
-> Para efetivá-las na branch principal, você deverá abrir um _pull request_ da sua branch para a branch master.
+Você pode fazer um Fork do projeto para você (cópia). 
+Se sua intenção for de incrementar ou melhorar o código existente em algum ponto você também pode abrir um _pull request_ da sua branch para a branch master.
